@@ -14,8 +14,10 @@ Analysis
 ________
 Questions
 
-How does the year of renovation affect the home's price?
-How does the home's price change based on its exterior appearance?
-How does the number of bathrooms affect the home's price?
-How does the number of floors affect the home's price?
+• How does the year of renovation affect the home's price?
+• How does the home's price change based on its exterior appearance?
+• How does the number of bathrooms affect the home's price?
+• How does the number of floors affect the home's price?
+________
+All these questions were summarized in the Dashboard.
 
